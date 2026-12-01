@@ -16,7 +16,6 @@ nav_order: 2
 <!-- define styles -->
 <style>
     .paper {
-        display: block;   /*starts each paper on a new line and lets it occupy the available width.*/
         padding-left: 40px; /*adds a left padding of 40 pixels the block*/
         margin-bottom: 24px; /*adds a bottom margin of 24 pixels to create space between papers*/
     }
@@ -28,71 +27,65 @@ nav_order: 2
         margin-right: 1rem;
     }
 </style>
-<!-- <style>
-    .authors {
-        color: #000000;
-        font-size: 16px;
-    }
-</style>
-<style>
-    .notes {
-        color: #000000;
-        font-size: 16px;
-    }
-</style> -->
 
+<div style="color:grey; font-size:1.25rem;">
+WORKING PAPERS
+</div>
 
-<span style="color:grey; font-size:1.25rem;">
-    WORKING PAPERS
-</span>
+<div class="paper">
+    <div>
+        <span class="title">
+        Risk Shifting in the Global Financial Network
+        </span>
+        <span class="authors">
+        Solo Authored
+        </span>
+    </div>
+    <div>
+        <a href="/assets/pdf/Risk_Shifting_in_the_Global_Financial_Network.pdf">PDF</a>
+        <a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7716498">SSRN</a>
+    </div>
+</div>
 
-<span class="paper">
-    <span class="title">
-    Risk Shifting in the Global Financial Network
-    </span>
-    <span class="authors">
-    Solo Authored
-    </span><br>
-    <span class="notes">
-    [PDF]({{ '/assets/pdf/Risk_Shifting_in_the_Global_Financial_Network.pdf' | relative_url }})
-    </span>
-    <span class="notes">
-    [SSRN](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7716498)
-    </span>
-</span>
-
-<span class="paper">
+<div class="paper">
+<div>
     <span class="title">
     Inelastic by Construction 
     </span>
     <span class="authors">
-    with [Tony Zhang](https://tzhang-econ.github.io/) 
-    </span><br>
-    <span class="notes">
-    [SSRN](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6749023)
+        with
+        <a href="https://tzhang-econ.github.io/" class="authors">Tony Zhang</a>
     </span>
-</span>
+</div>
+    <a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6749023">SSRN</a>
+</div>
 
-<span class="paper">
-    <span class="title">
-    Large Language Models as Human Proxies and Information Extraction Tools
-    </span>
-    <span class="authors">
-    with [Sreedhar Bharath](https://search.asu.edu/profile/1621125) 
-    </span><br>
-    <span class="notes">
-    [draft coming soon]()
-    </span>
-</span>
+<div class="paper">
+    <div>
+        <span class="title">
+        Large Language Models as Human Proxies and Information Extraction Tools
+        </span>
+        <span class="authors">
+            with
+            <a href="https://search.asu.edu/profile/1621125">Sreedhar Bharath</a>
+        </span>
+    </div>
+    <div>
+        <a href="">draft coming soon</a>
+    </div>
+</div>
 
-<span class="paper">
-    <span class="title">
-    Carbon Price Uncertainty Can Encourage Decarbonization
-    </span>
-    <span class="authors">
-    with [Min Jiang](https://www.rotman.utoronto.ca/programs/phd-program/phd-student-profiles/minminna-jiang/) 
-    </span><br>
-    <span class="notes">
-    [draft coming soon]()
-    </span>
-</span>
+<div class="paper">
+    <div>
+        <span class="title">
+        Carbon Price Uncertainty Can Encourage Decarbonization
+        </span>
+        <span class="authors">
+        with
+        <a href="https://www.rotman.utoronto.ca/programs/phd-program/phd-student-profiles/minminna-jiang/">Min Jiang</a>
+        </span>
+    </div>
+    <div>
+        <a href="">draft coming soon</a>
+    </div>
+</div>
